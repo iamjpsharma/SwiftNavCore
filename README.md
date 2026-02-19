@@ -1,11 +1,11 @@
 # SwiftNavCore
 
-[![Platform](https://img.shields.io/cocoapods/p/SwiftNavCore.svg?style=flat)](https://cocoapods.org/pods/SwiftNavCore)
-[![License](https://img.shields.io/cocoapods/l/SwiftNavCore.svg?style=flat)](https://cocoapods.org/pods/SwiftNavCore)
 [![Version](https://img.shields.io/cocoapods/v/SwiftNavCore.svg?style=flat)](https://cocoapods.org/pods/SwiftNavCore)
-[![Swift](https://img.shields.io/badge/Swift-5.7+-orange.svg)](https://swift.org)
-[![iOS](https://img.shields.io/badge/iOS-15.0+-blue.svg)](https://developer.apple.com/ios/)
-[![macOS](https://img.shields.io/badge/macOS-11.0+-blue.svg)](https://developer.apple.com/macos/)
+[![License](https://img.shields.io/cocoapods/l/SwiftNavCore.svg?style=flat)](https://cocoapods.org/pods/SwiftNavCore)
+[![Platform](https://img.shields.io/cocoapods/p/SwiftNavCore.svg?style=flat)](https://cocoapods.org/pods/SwiftNavCore)
+[![Swift 5.7+](https://img.shields.io/badge/Swift-5.7%2B-orange.svg)](https://swift.org)
+[![iOS 15.0+](https://img.shields.io/badge/iOS-15.0%2B-blue.svg)](https://developer.apple.com/ios/)
+[![macOS 11.0+](https://img.shields.io/badge/macOS-11.0%2B-blue.svg)](https://developer.apple.com/macos/)
 
 The definitive production-grade navigation engine for SwiftUI. Features a complete UIKit bridge, type-safe routing, deep linking, custom transitions, and intelligent modal management. Rivals native navigation with 100% test coverage and zero dependencies.
 
@@ -30,6 +30,16 @@ The definitive production-grade navigation engine for SwiftUI. Features a comple
 - SwiftUI
 
 ## Installation
+
+### CocoaPods
+
+Add the following line to your `Podfile`:
+
+```ruby
+pod 'SwiftNavCore'
+```
+
+Then run `pod install`.
 
 ### Swift Package Manager
 
