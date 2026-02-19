@@ -1,0 +1,98 @@
+
+ -> SwiftUINavigationPilot  SwiftUINavigationPilot (1.0.0) - Analyzing on iOS 15.0 platform.
+  - Generating Info.plist file at `../../../../var/folders/41/hj3zpm0s6q1c3xy37s3j84xrh624gy/T/CocoaPods-Lint-20260219-16745-czzy45-SwiftUINavigationPilot/App/App-Info.plist`
+  Preparing
+
+Analyzing dependencies
+
+Inspecting targets to integrate
+  Using `ARCHS` setting to build architectures of target `Pods-App`: (``)
+
+Fetching external sources
+-> Fetching podspec for `SwiftUINavigationPilot` from `/Users/jaiprakashs/Desktop/SwiftUINavigationPilot /SwiftUINavigationPilot.podspec`
+
+Resolving dependencies of 
+
+Comparing resolved specification to the sandbox manifest
+  A SwiftUINavigationPilot
+
+Downloading dependencies
+
+-> Installing SwiftUINavigationPilot (1.0.0)
+ > Git download
+ > Git download
+     $ /usr/bin/git clone https://github.com/iamjpsharma/SwiftUINavigationPilot.git /var/folders/41/hj3zpm0s6q1c3xy37s3j84xrh624gy/T/d20260219-16745-k7jgek --template= --single-branch --depth 1 --branch 1.0.0
+     Cloning into '/var/folders/41/hj3zpm0s6q1c3xy37s3j84xrh624gy/T/d20260219-16745-k7jgek'...
+     remote: Repository not found.
+     fatal: repository 'https://github.com/iamjpsharma/SwiftUINavigationPilot.git/' not found
+
+[!] Error installing SwiftUINavigationPilot
+ -> SwiftUINavigationPilot (1.0.0)
+    - NOTE  | url: The URL (https://github.com/iamjpsharma/SwiftUINavigationPilot) is not reachable.
+    - ERROR | [iOS] unknown: Encountered an unknown error ([!] /usr/bin/git clone https://github.com/iamjpsharma/SwiftUINavigationPilot.git /var/folders/41/hj3zpm0s6q1c3xy37s3j84xrh624gy/T/d20260219-16745-k7jgek --template= --single-branch --depth 1 --branch 1.0.0
+
+Cloning into '/var/folders/41/hj3zpm0s6q1c3xy37s3j84xrh624gy/T/d20260219-16745-k7jgek'...
+remote: Repository not found.
+fatal: repository 'https://github.com/iamjpsharma/SwiftUINavigationPilot.git/' not found
+
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader.rb:144:in `rescue in execute_command'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader.rb:141:in `execute_command'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-downloader-2.1/lib/cocoapods-downloader/base.rb:175:in `block in executable'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-downloader-2.1/lib/cocoapods-downloader/git.rb:107:in `block in clone'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader.rb:175:in `block in ui_sub_action'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/user_interface.rb:64:in `section'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader.rb:174:in `ui_sub_action'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-downloader-2.1/lib/cocoapods-downloader/git.rb:105:in `clone'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-downloader-2.1/lib/cocoapods-downloader/git.rb:73:in `download!'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-downloader-2.1/lib/cocoapods-downloader/base.rb:83:in `block in download'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader.rb:159:in `block in ui_action'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/user_interface.rb:64:in `section'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader.rb:158:in `ui_action'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-downloader-2.1/lib/cocoapods-downloader/base.rb:81:in `download'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader.rb:110:in `download_source'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader.rb:77:in `download_request'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader/cache.rb:256:in `download'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader/cache.rb:239:in `block in uncached_pod'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader/cache.rb:266:in `in_tmpdir'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader/cache.rb:238:in `uncached_pod'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader/cache.rb:33:in `download_pod'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/downloader.rb:42:in `download'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer/pod_source_downloader.rb:69:in `download!'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer/pod_source_installer.rb:117:in `download_source'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer/pod_source_installer.rb:67:in `install!'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer.rb:621:in `install_source_of_pod'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer.rb:539:in `block (2 levels) in install_pod_sources'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/user_interface.rb:86:in `titled_section'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer.rb:538:in `block in install_pod_sources'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer.rb:535:in `each'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer.rb:535:in `install_pod_sources'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer.rb:258:in `block in download_dependencies'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/user_interface.rb:64:in `section'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/installer.rb:257:in `download_dependencies'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/validator.rb:582:in `block in download_pod'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/validator.rb:582:in `each'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/validator.rb:582:in `download_pod'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/validator.rb:404:in `block in perform_extensive_analysis'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/validator.rb:398:in `each'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/validator.rb:398:in `perform_extensive_analysis'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/validator.rb:129:in `validate'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/command/spec/lint.rb:90:in `block in run'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/command/spec/lint.rb:71:in `each'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/command/spec/lint.rb:71:in `run'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/claide-1.1.0/lib/claide/command.rb:334:in `run'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/command.rb:52:in `run'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/bin/pod:55:in `<top (required)>'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/bin/pod:25:in `load'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/bin/pod:25:in `<main>'
+) during validation.
+
+Analyzed 1 podspec.
+
+[!] The spec did not pass validation, due to 1 error.
+
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/command/spec/lint.rb:107:in `run'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/claide-1.1.0/lib/claide/command.rb:334:in `run'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/lib/cocoapods/command.rb:52:in `run'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/lib/ruby/gems/3.1.0/gems/cocoapods-1.16.2/bin/pod:55:in `<top (required)>'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/bin/pod:25:in `load'
+/Users/jaiprakashs/.rbenv/versions/3.1.0/bin/pod:25:in `<main>'
